@@ -40,4 +40,37 @@ Our MCP server lets apps such as Claude, ChatGPT, and Cursor search courses, fin
 npx -y illini-scheduler-mcp
 ```
 
-[MCP
+[MCP setup guide](https://github.com/illini-scheduler/illini-scheduler/blob/main/mcp/README.md) and [API docs](https://github.com/illini-scheduler/illini-scheduler/blob/main/docs/API.md)
+
+## 🚀 Run it locally
+
+You need Node.js 20 or newer, git, make, and bash. On Windows, use Git Bash or WSL.
+
+```bash
+git clone https://github.com/illini-scheduler/illini-scheduler
+cd illini-scheduler
+(cd web && npm ci) && (cd mcp && npm ci)
+make data
+make build
+make serve
+```
+
+Then open `localhost:4173`.
+
+[Project README](https://github.com/illini-scheduler/illini-scheduler#readme)
+
+## Contributing
+
+Create a branch for your change and open a pull request. It merges into `main` after checks pass.
+
+[Contributing guide](https://github.com/illini-scheduler/illini-scheduler/blob/main/CONTRIBUTING.md)
+
+## Privacy
+
+You can plan without signing in, and your plans stay in your browser. Posting a review requires an Illinois sign in. A few features, such as live bus times, send limited data.
+
+## License and disclaimer
+
+The app's code uses the MIT license. Data keeps the terms of its original sources.
+
+Illini Scheduler is not affiliated with the University of Illinois. Data may be out of date, so confirm sections, seats, and restrictions in Self Service before you register.
